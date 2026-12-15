@@ -1,4 +1,4 @@
-# BMI Calculator
+# BMI Machine 2
 
 A simple command-line Body Mass Index (BMI) calculator in Python. This application calculates the BMI based on the user’s input for weight (in kilograms) and height (in meters), then classifies the BMI into standard categories.
 
@@ -13,7 +13,8 @@ A simple command-line Body Mass Index (BMI) calculator in Python. This applicati
 
 ## Requirements
 
-- Python 3.x
+- Python 3
+- Python install manager
 
 ## How to Use
 
@@ -22,9 +23,9 @@ A simple command-line Body Mass Index (BMI) calculator in Python. This applicati
 3. Run the script using the command:
 
     ```bash
-    python bmi_calculator.py
+    python bmi_calculator.txt
     ```
-
+   Or find the VBS script and open it.
 4. Follow the prompts:
    - Enter your weight in kilograms.
    - Enter your height in meters.
@@ -37,9 +38,9 @@ Welcome to the BMI Calculator
 Enter your weight in kilograms: 70
 Enter your height in meters: 1.75
 Your BMI is: 22.86
-Category: Normal weight
+Category: You're Healthy!
 ```
 
 ## License
 
-This project is open-source and available under the [MIT License](LICENSE).
+This project is open-source, but licenseless.
