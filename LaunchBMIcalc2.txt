@@ -1,29 +1,37 @@
-def calculate_bmi(weight, height):
-    return weight / (height ** 2)
+def calculate_bmi(weight, height_cm):
+    height_m = height_cm / 100
+    return weight / (height_m ** 2)
+
 
 def bmi_category(bmi):
     if bmi < 18.5:
         return "You're Underweight!"
-    elif 18.5 <= bmi < 24.9:
+    elif bmi < 25.0:
         return "You're Healthy!"
-    elif 25 <= bmi < 29.9:
+    elif bmi < 30.0:
         return "You're Overweight!"
     else:
         return "You're Obese!"
+
 
 def main():
     print("Welcome to the BMI Machine")
     try:
         weight = float(input("Enter your weight in kilograms: "))
-        height = float(input("Enter your height in meters: "))
-        
-        bmi = calculate_bmi(weight, height)
+        height_cm = float(input("Enter your height in centimeters: "))
+
+        if weight <= 0 or height_cm <= 0:
+            print("Weight and height must be positive numbers. Restart the app to try again.")
+            return
+
+        bmi = calculate_bmi(weight, height_cm)
         category = bmi_category(bmi)
 
-        print(f"Your BMI is: {bmi:.2f}")
-        print(f"Category: {category}")
+        print(f"Your BMI is {bmi:.2f}.")
+        print(f"{category}")
     except ValueError:
         print("Please enter valid numbers for weight and height. Restart the app to try again.")
+
 
 if __name__ == "__main__":
     main()
