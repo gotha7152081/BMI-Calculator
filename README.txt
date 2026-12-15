@@ -34,7 +34,7 @@ A simple command-line Body Mass Index (BMI) calculator in Python. This applicati
 ## Example
 
 ```plaintext
-Welcome to the BMI Calculator
+Welcome to the BMI Machine 2
 Enter your weight in kilograms: 70
 Enter your height in meters: 1.75
 Your BMI is: 22.86
