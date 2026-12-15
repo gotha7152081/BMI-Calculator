@@ -17,8 +17,8 @@ def bmi_category(bmi):
 def main():
     print("Welcome to the BMI Machine")
     try:
-        weight = float(input("Enter your weight in kilograms: "))
-        height_cm = float(input("Enter your height in centimeters: "))
+        weight = float(input("Enter your weight in kilograms. "))
+        height_cm = float(input("Enter your height in centimeters. "))
 
         if weight <= 0 or height_cm <= 0:
             print("Weight and height must be positive numbers. Restart the app to try again.")
