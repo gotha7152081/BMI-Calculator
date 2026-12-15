@@ -23,7 +23,7 @@ A simple command-line Body Mass Index (BMI) calculator in Python. This applicati
 3. Run the script using the command:
 
     ```bash
-    python bmi_calculator.txt
+    python LaunchBMIcalc2.txt
     ```
    Or find the VBS script and open it.
 4. Follow the prompts:
